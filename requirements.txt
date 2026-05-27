@@ -1,0 +1,6 @@
+pyrogram
+tgcrypto
+python-dotenv
+aiohttp
+Pillow
+animepahe-dl-tmux==1.3.5
